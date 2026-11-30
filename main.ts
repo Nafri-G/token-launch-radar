@@ -108,7 +108,6 @@ function chmodTree(dir: string): void {
     }
   }
 }
-chmodSync(out, 0o755);
 chmodTree(out);
 
 const dossierBytes = statSync(join(out, 'dossier.json')).size;
